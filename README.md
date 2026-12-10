@@ -1,6 +1,6 @@
-# 021 Trade
+# Trade app
 
-A Flutter paper-trading app for Indian equities. It uses a local mock market feed; there is no backend or real order execution.
+
 
 ## Run
 
